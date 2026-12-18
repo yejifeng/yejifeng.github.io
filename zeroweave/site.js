@@ -36,7 +36,7 @@ const copyBtn=document.getElementById('copy');
 if(copyBtn){
   copyBtn.onclick=()=>{
     const ok=()=>{copied=true;render();setTimeout(()=>{copied=false;render()},1800)};
-    const fb=()=>{const a=document.createElement('textarea');a.value=EMAIL;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()};
+    const fb=()=>{const a=document.createElement('textarea');a.value=EMAIL;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{if(document.execCommand('copy'))ok()}catch(e){}a.remove()};
     try{navigator.clipboard.writeText(EMAIL).then(ok,fb)}catch(e){fb()}
   };
 }
