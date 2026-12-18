@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ZeroWeave</title>
 <meta name="description" content="ZeroWeave: a minimalist iOS number-puzzle game. Weave one thread that lands on zero.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23F4F2EC'/%3E%3Cpath d='M7 8h14L7 20h14' fill='none' stroke='%232E9E6B' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -56,10 +56,5 @@
 </main>
 <footer class="wrap pb-10 text-center text-[13px] font-bold" style="color:var(--ink-soft)"><nav class="flex justify-center gap-5 mb-3"><a href="index.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)" data-i="n_home">Home</a><a href="support.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)" data-i="n_support">Support</a><a href="privacy.html" class="underline-offset-4 hover:underline" style="color:var(--ink-soft)" data-i="n_privacy">Privacy</a></nav><span data-i="foot">© 2026 ZeroWeave · All rights reserved</span></footer>
 <script src="site.js"></script>
-<script>
-// demo grid: [text, kind, pathDelay|null]
-const G=[['+5','plus',0],['-8','minus',.25],['-4','minus'],['±','flip'],['×2','times',.5],['+6','plus',.75],['+1','plus'],['#','block'],['-3','minus']];
-document.getElementById('demo').innerHTML=G.map(([t,k,d])=>`<div class="press key ${d!=null?'on':''}" style="--f:var(--${k});--b:var(--${k}-base);${d!=null?`--d:${d}s`:''}">${t==='#'?'<svg viewBox="0 0 62 62" width="64" height="64" fill="none" stroke-linecap="round" class="absolute inset-0"><path d="M40 0L34 17L42 27L31 38M34 17L20 24M31 38L35 50M0 44L13 40L19 48" stroke="#2F3236" stroke-width="1.8"/></svg>':t}</div>`).join('');
-</script>
 </body>
 </html>
